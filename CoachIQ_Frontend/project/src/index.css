@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased font-sans select-none touch-pan-y;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Custom font weight for "Black" appearance in design */
+  .font-black {
+    font-weight: 900;
+  }
+}
+
+@layer components {
+  .card-shadow {
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+  }
+
+  /* Safe area for mobile devices */
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Custom Scrollbar for the batch student list */
+.divide-y::-webkit-scrollbar {
+  width: 4px;
+}
+
+.divide-y::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.divide-y::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 10px;
+}
